@@ -4,3 +4,10 @@
   justify-content: center;
   gap: var(--glob-spacing-m);
 }
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--mat-sys-corner-medium);
+}

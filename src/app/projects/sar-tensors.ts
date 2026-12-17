@@ -117,51 +117,39 @@ export class SarTensorsComponent {
   cpImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-cp-decomp.1500x500.png',
-      imgWidth: 1500,
-      imgHeight: 500,
       thumbSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-cp-decomp.1500x500.png',
       thumbAlt:
         'CP decomposition decomposes a tensor into a sum of components, each reconstructed from factor vectors.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   constrainedImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-constrained-td.1500x500.png',
-      imgWidth: 1500,
-      imgHeight: 500,
       thumbSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-constrained-td.1500x500.png',
       thumbAlt:
         'Constrained decomposition extends the CP decomposition and allows different constraints to be set on the factors.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   forwardPassImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-constrained-td-forward.1500x800.png',
-      imgWidth: 1500,
-      imgHeight: 800,
       thumbSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-constrained-td-forward.1500x800.png',
       thumbAlt: 'Forward pass reconstructs the tensor and computes the distance to the input data.',
-      thumbClass: 'img-rounded img-h300',
-      thumbCropped: false,
+      thumbHeight: 300,
     },
   ];
 
   modelBasedImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-model-based-td.1500x950.png',
-      imgWidth: 1500,
-      imgHeight: 950,
       thumbSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-model-based-td.1500x950.png',
       thumbAlt:
         'Model-based decomposition represents the signal as a sum of model-based components and provides estimates for geophysical parameters.',
-      thumbClass: 'img-rounded img-h400',
-      thumbCropped: false,
+      thumbHeight: 400,
     },
   ];
 }

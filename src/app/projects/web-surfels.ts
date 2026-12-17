@@ -96,102 +96,72 @@ export class WebSurfelsComponent {
   neuschwansteinImages: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-neuschwanstein-01.1492x1330.jpg',
-      imgWidth: 1492,
-      imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-neuschwanstein-01.561x500.jpg',
       thumbAlt: 'Rendered point cloud of the Neuschwanstein Castle, view from above.',
-      thumbClass: 'img-rounded img-h250',
-      thumbCropped: false,
+      thumbHeight: 250,
     },
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-neuschwanstein-02.1873x1330.jpg',
-      imgWidth: 1873,
-      imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-neuschwanstein-02.704x500.jpg',
       thumbAlt: 'Rendered point cloud of the Neuschwanstein Castle, view of the courtyard.',
-      thumbClass: 'img-rounded img-h250',
-      thumbCropped: false,
+      thumbHeight: 250,
     },
   ];
 
   dragonImages: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-dragon-01.1380x1165.jpg',
-      imgWidth: 1380,
-      imgHeight: 1165,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-dragon-01.592x500.jpg',
       thumbAlt: 'Low-resolution Stanford dragon, 1210 splats.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-dragon-02.1380x1165.jpg',
-      imgWidth: 1380,
-      imgHeight: 1165,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-dragon-02.592x500.jpg',
       thumbAlt: 'Medium-resolution Stanford dragon, 27869 splats.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-dragon-03.1380x1165.jpg',
-      imgWidth: 1380,
-      imgHeight: 1165,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-dragon-03.592x500.jpg',
       thumbAlt: 'High-resolution Stanford dragon, 435545 splats.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   streetViewImages: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-street-view-01.2079x1330.jpg',
-      imgWidth: 2079,
-      imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-street-view-01.782x500.jpg',
       thumbAlt: 'Point cloud reconstructed from Google Street View in Paris, view from above.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-street-view-02.1661x1063.jpg',
-      imgWidth: 1661,
-      imgHeight: 1063,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-street-view-02.781x500.jpg',
       thumbAlt: 'Point cloud reconstructed from Google Street View in Paris, view from the street.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   sphereImages: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-sphere-01.1330x1330.jpg',
-      imgWidth: 1330,
-      imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-sphere-01.500x500.jpg',
       thumbAlt: 'Rendered Sphere, small splats, no color blending.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-sphere-02.1330x1330.jpg',
-      imgWidth: 1330,
-      imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-sphere-02.500x500.jpg',
       thumbAlt: 'Rendered Sphere, larger overlapping splats, no color blending.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
     {
       imgSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-sphere-03.1330x1330.jpg',
-      imgWidth: 1330,
-      imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-sphere-03.500x500.jpg',
       thumbAlt: 'Rendered Sphere, larger splats with color blending.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 }

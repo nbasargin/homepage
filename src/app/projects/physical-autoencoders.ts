@@ -89,75 +89,54 @@ export class PhysicalAutoencodersComponent {
   physicalImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-physics.1000x500.png',
-      imgWidth: 1000,
-      imgHeight: 500,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-physics.1000x500.png',
       thumbAlt: 'Physical forward models map physical parameters to the expected SAR signal.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   mlImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-ml.1000x500.png',
-      imgWidth: 1000,
-      imgHeight: 500,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-ml.1000x500.png',
       thumbAlt: 'ML models are commonly used to predict geophysical parameters from SAR data.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   combinedImage: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-combined.1500x500.png',
-      imgWidth: 1500,
-      imgHeight: 500,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-combined.1500x500.png',
       thumbAlt: 'Physical autoencoder combines an ML encoder with a physical model acting as a decoder.',
-      thumbClass: 'img-rounded img-h200',
-      thumbCropped: false,
+      thumbHeight: 200,
     },
   ];
 
   cvprImages: Array<GalleryImage> = [
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-01.4080x3072.jpg',
-      imgWidth: 4080,
-      imgHeight: 3072,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-01.664x500.jpg',
       thumbAlt: 'NVIDIA researcher celebration social event at Ole Smoky.',
-      thumbClass: 'img-rounded img-h250',
-      thumbCropped: false,
+      thumbHeight: 250,
     },
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-02.3402x2562.jpg',
-      imgWidth: 3402,
-      imgHeight: 2562,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-02.664x500.jpg',
       thumbAlt: 'Several tech demos were presented in parallel to the main conference.',
-      thumbClass: 'img-rounded img-h250',
-      thumbCropped: false,
+      thumbHeight: 250,
     },
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-03.4080x3072.jpg',
-      imgWidth: 4080,
-      imgHeight: 3072,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-03.664x500.jpg',
       thumbAlt: 'Keynotes and oral presentations in the Karl F. Dean Grand Ballroom.',
-      thumbClass: 'img-rounded img-h250',
-      thumbCropped: false,
+      thumbHeight: 250,
     },
     {
       imgSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-04.2651x1996.jpg',
-      imgWidth: 2651,
-      imgHeight: 1996,
       thumbSrc: baseUrl + 'assets/projects/physical-autoencoders/physical-autoencoders-cvpr-04.664x500.jpg',
       thumbAlt: 'Poster session with about 500 posters in parallel.',
-      thumbClass: 'img-rounded img-h250',
-      thumbCropped: false,
+      thumbHeight: 250,
     },
   ];
 }
