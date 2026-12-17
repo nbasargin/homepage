@@ -23,10 +23,9 @@ export const sarTensorsDescription: ProjectDescription = {
       <div class="center-col">
         <div class="block-title">SAR Tensors</div>
         <p>
-          A large portion of my PhD is dedicated to tensor decompositions for SAR data, which features multiple
-          dimensions including time, polarization, and frequency. The main motivation is to extract information along
-          several dimensions at once, instead of looking at each data dimension individually. We have explored two
-          approaches:
+          A large part of my PhD focuses on tensor decompositions for SAR data, which features multiple dimensions
+          including time, polarization, and frequency. The main motivation is to extract information along several
+          dimensions at once, instead of looking at each data dimension individually. We have explored two approaches:
         </p>
         <ul>
           <li>Constrained Tensor Decompositions, a fully algebraic and model-free approach</li>
@@ -60,14 +59,14 @@ export const sarTensorsDescription: ProjectDescription = {
         <hp-gallery [images]="forwardPassImage"></hp-gallery>
 
         <p>
-          To minimize the distance, gradients to the unconstrained factors are propagated in the backward pass, and the
-          optimization step is performed to update the factors. The process is repeated until convergence.
+          To minimize the distance, gradients with respect to the unconstrained factors are computed in the backward
+          pass, and the optimization step is performed to update the factors. The process is repeated until convergence.
         </p>
 
         <p>
           The proposed framework is applied to polarimetric SAR time series data to analyze changes over agricultural
-          areas. The obtained temporal factors describe the changes in the signal in a compact way and show a
-          correlation to certain crop parameters. Furthermore, the methods allows to quantify changes in more detail and
+          areas. The obtained temporal factors describe the changes in the signal in a compact way and correlate with
+          certain crop parameters. Furthermore, the method makes it possible to quantify changes in more detail and
           provides an interpretation through the extracted polarimetric factors. More details on constrained
           decompositions can be found in the following paper.
         </p>
@@ -85,11 +84,11 @@ export const sarTensorsDescription: ProjectDescription = {
         <p>
           The next development is the integration of physical models into the decomposition. The main advantage is the
           ability to directly estimate geophysical parameters from the data. Here, the physical models connect the
-          geophysical parameters like soil moisture to the exected SAR signal. At the same time, tensors provide a
-          larger observation space compared to individual covariance matrices, allowing to use more advanced physical
-          models with more parameters. This is especially important for scenarios where the signal is a mixture of
-          several scattering mechanisms. For example, over agricultural areas, where both the ground and the vegetation
-          influence the signal.
+          geophysical parameters like soil moisture to the expected SAR signal. At the same time, tensors provide a
+          larger observation space compared to individual covariance matrices, enabling the use of more advanced
+          physical models with more parameters. This is especially important for scenarios where the signal is a mixture
+          of several scattering mechanisms, for example over agricultural areas, where both the ground and the
+          vegetation influence the signal.
         </p>
 
         <hp-gallery [images]="modelBasedImage"></hp-gallery>
@@ -135,7 +134,7 @@ export class SarTensorsComponent {
       imgHeight: 500,
       thumbSrc: baseUrl + 'assets/projects/sar-tensors/sar-tensors-constrained-td.1500x500.png',
       thumbAlt:
-        'Constrained decomposition extends the CP decomposition and allows to set different constraints on the factors.',
+        'Constrained decomposition extends the CP decomposition and allows different constraints to be set on the factors.',
       thumbClass: 'img-rounded img-h200',
       thumbCropped: false,
     },

@@ -60,8 +60,8 @@ export const physicalAutoencodersDescription: ProjectDescription = {
         <hp-gallery [images]="mlImage"></hp-gallery>
 
         <p>
-          The main idea of this paper is to combine ML with physical models into a single autoencoder architecture. An
-          ML encoder projects the data into a physical latent space, where each latent parameter has a physical meaning
+          The main idea of this paper is to combine ML and physical models in a single autoencoder architecture. An ML
+          encoder projects the data into a physical latent space, where each latent parameter has a physical meaning
           (e.g. soil moisture, surface intensity, etc.). The latent parameters are then passed through a differentiable
           physics-based decoder to reconstruct the original signal.
         </p>
@@ -70,9 +70,9 @@ export const physicalAutoencodersDescription: ProjectDescription = {
 
         <p>
           This approach creates a fully explainable latent space, provides estimates for the physical parameters, and
-          allows to assess the reliability of the estimates through the physical model. The architecture can be trained
-          in a fully self-supervised way using unlabeled data and then fine-tuned on labeled datasets to improve the
-          prediction performance.
+          makes it possible to assess the reliability of the estimates through the physical model. The architecture can
+          be trained in a fully self-supervised way using unlabeled data and then fine-tuned on labeled datasets to
+          improve the prediction performance.
         </p>
 
         <div class="block-subtitle mt-l">EarthVision and CVPR 2025</div>

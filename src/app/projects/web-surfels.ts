@@ -70,10 +70,10 @@ export const webSurfelsDescription: ProjectDescription = {
         <hp-gallery [images]="streetViewImages"></hp-gallery>
 
         <p>
-          The Google Street View demo demonstrates the integration of the renderer with an existing service. The demo
-          loads the publicly available data from the Google Street View API and reconstructs local point clouds from
-          panoramas. Then, the demo crawls adjacent panoramas and progressively expands the point cloud to reconstruct
-          whole city districts directly in the browser.
+          The Google Street View demo shows how to integrate the renderer with an existing service. The demo loads the
+          publicly available data from the Google Street View API and reconstructs local point clouds from panoramas.
+          Then, the demo crawls adjacent panoramas and progressively expands the point cloud to reconstruct whole city
+          districts directly in the browser.
         </p>
         <p class="warning-note">
           Note: the street view API has changed since 2020, so the demo is running on the old cached data.
@@ -108,7 +108,7 @@ export class WebSurfelsComponent {
       imgWidth: 1873,
       imgHeight: 1330,
       thumbSrc: baseUrl + 'assets/projects/web-surfels/web-surfels-neuschwanstein-02.704x500.jpg',
-      thumbAlt: 'Rendered point cloud of the Neuschwanstein Castle, view the courtyard.',
+      thumbAlt: 'Rendered point cloud of the Neuschwanstein Castle, view of the courtyard.',
       thumbClass: 'img-rounded img-h250',
       thumbCropped: false,
     },

@@ -17,8 +17,9 @@ import { baseUrl } from '../../environments/environment';
             <p>
               Hi! I'm a PhD researcher at the German Aerospace Center (DLR) working on multidimensional data analysis
               and physics-informed machine learning. Before that, I completed my Master's degree in Computer Science at
-              the Technical University of Munich (TUM) with a focus on computer graphics and machine learning. While my
-              current work focuses on Python and PyTorch, I have a strong background in web development and TypeScript.
+              the Technical University of Munich (TUM) with a focus on computer graphics and machine learning. I
+              currently work mainly with Python and PyTorch, and also have a background in web development and
+              TypeScript.
             </p>
           </div>
           <img [src]="avatarUrl" alt="Profile Picture" class="avatar" />

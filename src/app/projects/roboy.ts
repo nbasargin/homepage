@@ -23,9 +23,9 @@ export const roboyDescription: ProjectDescription = {
         <div class="block-title">Roboy</div>
 
         <p>
-          I had a chance to join the Roboy student team in 2017 and actively participated in middleware and cognition
-          projects for three semesters. Apart from the main projects, the team organized several events and activities,
-          such as hackathons, lab tours, and presentations at exhibitions.
+          I joined the Roboy student team in 2017 and worked on middleware and cognition projects for three semesters.
+          Apart from the main projects, the team organized several events and activities, such as hackathons, lab tours,
+          and presentations at exhibitions.
         </p>
 
         <div class="button-row">
@@ -52,7 +52,11 @@ export const roboyDescription: ProjectDescription = {
         </p>
 
         <div class="button-row">
-          <a mat-flat-button href="https://arxiv.org/abs/2310.01943" target="_blank">
+          <a
+            mat-flat-button
+            href="https://hackaday.io/project/19570-htc-vive-lighthouse-custom-tracking"
+            target="_blank"
+          >
             <mat-icon fontIcon="open_in_new"></mat-icon>
             Hackaday Article
           </a>
@@ -64,9 +68,9 @@ export const roboyDescription: ProjectDescription = {
 
         <div class="block-subtitle mt-l">Robotics Lab Tour</div>
         <p>
-          After summer semester 2017, the Roboy team organized a trip to visit several robotics labs in Germany, France,
-          and Switzerland. We visited HBP Neuromorphic Computing (Heidelberg), HBP Neurorobotics (Karlsruhe), High
-          Performance Humanoid Technologies Lab (Karlsruhe), Aldebaran Robotics (Paris), Sony CSL (Paris), RoBioSS
+          After the 2017 summer semester, the Roboy team organized a trip to visit several robotics labs in Germany,
+          France, and Switzerland. We visited HBP Neuromorphic Computing (Heidelberg), HBP Neurorobotics (Karlsruhe),
+          High Performance Humanoid Technologies Lab (Karlsruhe), Aldebaran Robotics (Paris), Sony CSL (Paris), RoBioSS
           (Poitiers), Génération Robots (Mérignac), Flowers Lab (Talence), and EPFL BioRob (Lausanne).
         </p>
 
@@ -115,10 +119,10 @@ export const roboyDescription: ProjectDescription = {
         <div class="block-subtitle mt-l">Building Roboy 2.0</div>
 
         <p>
-          Winter semester 2017-2018 was also the time when the Roboy team started building Roboy 2.0. Many parts have
-          been 3D printed, and the team worked on the mechanical design, electronics, and software. Roboy 2.0 was
-          unveiled at the Hannover Messe in April 2018. As of 2025, Roboy 2.0 is on permanent display at the Deutsches
-          Museum in Munich.
+          Winter semester 2017-2018 was also the time when the Roboy team started building Roboy 2.0. Many parts were
+          3D-printed, and the team worked on the mechanical design, electronics, and software. Roboy 2.0 was unveiled at
+          the Hannover Messe in April 2018. As of 2025, Roboy 2.0 is on permanent display at the Deutsches Museum in
+          Munich.
         </p>
 
         <hp-gallery [images]="roboyV2Images"></hp-gallery>
@@ -126,9 +130,9 @@ export const roboyDescription: ProjectDescription = {
         <div class="block-subtitle mt-l">Supervising Student Teams</div>
 
         <p>
-          In the summer semester 2018 I had a chance to supervise two student teams: BotBoy and TalkToTwo. BotBoy
-          focused on refining the dialog system and implementation of a Telegram chatbot. TalkToTwo worked on improving
-          the audio processing and distinguishing between different speakers.
+          In the 2018 summer semester, I supervised two student teams: BotBoy and TalkToTwo. BotBoy focused on refining
+          the dialog system and implementing a Telegram chatbot. TalkToTwo worked on improving the audio processing and
+          distinguishing between different speakers.
         </p>
 
         <!--
@@ -162,7 +166,7 @@ export class RoboyComponent {
       imgWidth: 1078,
       imgHeight: 622,
       thumbSrc: baseUrl + 'assets/projects/roboy/roboy-lighthouse-tracking.693x400.png',
-      thumbAlt: 'Lighthouses regularly sweep the room with lasers, allowing to triangulate sensor positions.',
+      thumbAlt: 'Lighthouses regularly sweep the room with lasers, making it possible to triangulate sensor positions.',
       thumbClass: 'img-rounded img-h200',
       thumbCropped: false,
     },
@@ -210,7 +214,7 @@ export class RoboyComponent {
       imgWidth: 3655,
       imgHeight: 2741,
       thumbSrc: baseUrl + 'assets/projects/roboy/roboy-lab-tour-epfl.667x500.jpg',
-      thumbAlt: 'Pleurobot, EPFL Biorob, Lausanne.',
+      thumbAlt: 'Pleurobot, EPFL BioRob, Lausanne.',
       thumbClass: 'img-rounded img-h250',
       thumbCropped: false,
     },
